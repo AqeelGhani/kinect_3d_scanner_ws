@@ -1,0 +1,56 @@
+# ROS 2 / colcon build directories
+build/
+install/
+log/
+src/
+
+# Ignore markers
+COLCON_IGNORE
+AMENT_IGNORE
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+
+# C++ / CMake
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+*.exe
+*.out
+CMakeFiles/
+CMakeCache.txt
+CMakeLists.txt.user
+cmake_install.cmake
+compile_commands.json
+
+# ROS 2 / Gazebo / Bag files (Optional - uncomment if needed)
+*.bag
+*.db3
+*.mcap
+*.pcd
+
+# IDEs & Editors
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+.project
+.cproject
+.pydevproject
+*.swp
+*~
+.#*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+.env

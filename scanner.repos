@@ -1,0 +1,9 @@
+repositories:
+  kinectv1_ros2:
+    type: git
+    url: https://github.com/AqeelGhani/kinectv1_ros2.git
+    version: main
+  object_reconstructor_ros2:
+    type: git
+    url: https://github.com/AqeelGhani/object_reconstruction_ros2.git
+    version: main
