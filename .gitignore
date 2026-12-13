@@ -2,7 +2,16 @@
 build/
 install/
 log/
-src/
+
+# Cloned sub-repositories managed by vcstool
+/src/*
+!/src/.gitkeep
+
+# Exported 3D meshes
+/saved_mesh/*
+!/saved_mesh/.gitkeep
+*.ply
+*.pcd
 
 # Ignore markers
 COLCON_IGNORE
