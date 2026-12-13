@@ -4,7 +4,7 @@ A complete, real-time **3D RGB-D Object Reconstruction System** for **ROS 2 Jazz
 
 This meta-repository orchestrates the entire scanning stack inside a single multi-threaded ROS 2 composable container (`component_container_mt`) with intra-process zero-copy image transport, hot-plug USB device resilience, real-time GPU VRAM out-of-memory (OOM) guards, and one-command `.ply` triangle mesh export.
 
-
+![Kinect 3D Scanner Demo](https://github.com/user-attachments/assets/a1d1489a-ae3a-4f6c-81b5-d179e88b9c28)
 
 ---
 
@@ -39,6 +39,7 @@ This workspace integrates three modular ROS 2 packages managed via `vcstool` (`s
 
 ### End-to-End System Pipeline
 
+![Kinect 3D Scanner Pipeline](https://github.com/user-attachments/assets/4dac511a-59ab-4d2f-8e3a-4a93eb8d9ecb)
 
 ---
 
@@ -303,6 +304,14 @@ Save the resulting YAML calibration file to `src/kinect_3d_scanner_bringup/confi
 ---
 
 ## Output Example
+
+![3D Kinect Scanner Example 1](https://github.com/user-attachments/assets/95b65e88-0246-4837-91e7-e5c134cd59a0)
+
+![3D Kinect Scanner Example 2](https://github.com/user-attachments/assets/2d86b7fb-b22f-4f0c-95cf-48c2cc92700c)
+
+![3D Kinect Scanner Example 3](https://github.com/user-attachments/assets/157267a6-e506-4d9a-8f51-04c88e09b756)
+
+![3D Kinect Scanner Example 4](https://github.com/user-attachments/assets/ebb84f2c-9764-461b-9f90-8cb2e6f29cc1)
 
 ## Troubleshooting
 
